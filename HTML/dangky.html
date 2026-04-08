@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nón Xinh</title>
+    <!--link CSS-->
+    <link rel="stylesheet" href="../CSS/tmdt.css">
+    <link rel="icon" href="../Images/icon.jpg">
+    <!--Box icon-->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="nav container">
+            <a href="../HTML/tmdt.html" class="logo"> <img src="../Images/logo.png" alt="Logo shop" ></a>
+            <a href="../HTML/muluoitrai.html">Mũ Lưỡi trai</a>
+            <a href="../HTML/mulen.html">Mũ Len</a>
+            <a href="../HTML/mubucket.html">Mũ Bucket</a>
+            <a href="../HTML/dangnhap.html" class="chon">Đăng Ký</a>
+        </div>
+    </header>
+
+    <section id="khungto">
+        <h1>Đăng ký tài khoản </h1>
+        <form id="khung">
+          <div class="khungdien">
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" required>
+          </div>
+          <div class="khungdien">
+            <label for="phone-number">Số điện thoại:</label>
+            <input type="text" id="phone-number" name="phone-number" required>
+          </div>
+          <div class="khungdien">
+            <label for="password">Mật khẩu:</label>
+            <input type="password" id="password" name="password" required>
+          </div>
+          <div class="khungdien">
+            <label for="confirm-password">Nhập lại mật khẩu:</label>
+            <input type="password" id="confirm-password" name="confirm-password" required>
+          </div>
+          <div class="khungdien">
+            <label for="sex">Giới tính:</label>
+            <input type="radio" name="genre" value="Nam" checked="checked"/>Nam
+            <input type="radio" name="genre" value="Nữ"/> Nữ
+          </div>
+          <p id="message"></p>
+          <button type="submit">Đăng ký</button>
+          <input type="reset" value="Reset">
+          <p>Nếu bạn đã có tài khoản tại nonxinh.com vui lòng ấn vào <a href="../HTML/dangnhap.html" class="note"> Đăng nhập tài khoản </a> </p>
+        </form>
+    </section>
+ 
+
+    <section class="pr">
+        <div class="cot">
+            <h3> KÊNH TRUYỀN THÔNG </h3>
+            <div class="mangxh">
+                <a href="https://www.facebook.com/tea810"> <i class="fa-brands fa-facebook fa-2xl"></i> </a>
+                <a href="https://www.facebook.com/tea810"> <i class="fa-brands fa-youtube fa-2xl"></i> </a>
+                <a href="https://www.facebook.com/tea810"> <i class="fa-brands fa-instagram fa-2xl"></i> </a>
+                <a href="https://www.tiktok.com/@tea81004"> <i class="fa-brands fa-tiktok fa-2xl"></i> </a>
+            </div>
+        </div>
+        <div class="cot">
+            <h3> THÔNG TIN LIÊN HỆ </h3>
+            <p> Tư vấn mua hàng: 0833638353</p>
+            <p> Góp ý & Khiếu nại: 0123456789</p>
+            <p> Email: CSKHnonxinh@gmail.com</p>
+            <p> Trụ sở: Buôn Ma Thuột </p>
+        </div>
+        <div class="cot">
+            <h3> CHÍNH SÁCH BÁN HÀNG </h3>
+            <a href="../HTML/vanchuyen.html"> Chính sách vận chuyển </a>
+            <a href="../HTML/doitra.html"> Chính sách đổi trả </a>
+            <a href="../HTML/dichvu.html"> Điều khoản dịch vụ </a>
+            <a href="../HTML/thanhtoan.html"> Phương thức thanh toán </a>
+        </div>
+        </section>
+
+        <footer>
+        <div class="copyright">
+            <p>Bản quyền thuộc về Nón Xinh - Copyright 2024 © nonxinh.com.vn</p>
+        </div>
+        </footer>
+
+    <!-- Link IAVA -->
+    <script src="../JAVA/web.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nón Xinh</title>
+    <!--link CSS-->
+    <link rel="stylesheet" href="../CSS/tmdt.css">
+    <link rel="icon" href="../Images/icon.jpg">
+    <!--Box icon-->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="nav container">
+            <a href="../HTML/tmdt.html" class="logo"> <img src="../Images/logo.png" alt="Logo shop" ></a>
+            <a href="../HTML/muluoitrai.html">Mũ Lưỡi trai</a>
+            <a href="../HTML/mulen.html">Mũ Len</a>
+            <a href="../HTML/mubucket.html">Mũ Bucket</a>
+            <a href="../HTML/dangnhap.html">Đăng nhập</a>
+            <!-- Cart icon -->
+            <i class='bx bx-shopping-bag' id="cart-icon"></i>
+            <!-- Cart -->
+            <div class="cart">
+                <h2 class="cart-title">Giỏ hàng của bạn</h2>
+                <!-- Content -->
+                <div class="cart-content">                 
+                </div>
+                <!-- Total -->
+                <div class="total">
+                    <div class="total-title">Total</div>
+                    <div class="total-price">0đ</div>
+                </div>
+                <!-- Buy Button -->
+                <button type="button" class="btn-buy">Mua ngay</button>
+                <!-- Cart Close -->
+                <i class='bx bx-x' id="close-cart"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="thongtin">
+        <h3> Chính sách đổi trả </h3>
+            <h4>ĐIỀU KIỆN ĐỔI TRẢ HÀNG</h4>
+            <ul>
+                <li> Sản phẩm còn nguyên vẹn ban đầu, chưa qua sử dụng, có đủ tem mác.(mỗi sản phẩm đều có gắn 1 tag giấy của Nón Xinh nên quý khách khoan xé trước khi hài lòng nhé) </li>
+                <li> Sản phẩm còn đầy đủ hộp và phụ kiện kèm theo, chứng từ mua hàng, quà khuyến mãi kèm theo sản phẩm (nếu có). </li>
+                <li> Sản phẩm được xác định lỗi kỹ thuật, không do tác động bên ngoài. </li>
+                <li> Khách hàng cung cấp phiếu mua hàng để làm căn cứ đổi hàng. </li>
+                <li> Chính sách áp dụng cho khách mua hàng tại cửa hàng và online (với khách mua online, phí ship do khách tự thanh toán). </li>
+            </ul>
+        
+            <p><span class="indam">Phí đổi sản phẩm:</span> Đổi miễn phí</p>
+
+            <p class="indam">Thời gian đổi sản phẩm</p>
+            <ul>
+                <li> Kênh online: 30 ngày đầu tiên (tính từ ngày mua hàng) </li>
+                <li> Kênh offline: 15 ngày đầu tiên (tính từ ngày mua hàng) </li>
+            </ul>
+            
+            
+            <p class="indam">CÁC TRƯỜNG HỢP TỪ CHỐI ĐỔI HÀNG/TRẢ HÀNG NGOÀI QUY ĐỊNH</p>
+            <ul>
+                <li> Quá hạn thời gian đổi hàng.</li>
+                <li> Không có hóa đơn mua hàng.</li>
+                <li> Nhãn mác, mã vạch, bao bì, hộp đựng, sản phẩm không còn nguyên trạng, đã qua sử dụng</li>
+                <li> Sản phẩm không còn tem bảo hành, sử dụng sai quy cách, bảo quản và va chạm, ma sát với vật cứng làm trầy xước, hư hỏng=> từ chối đổi hàng, bảo hành theo chính sách bảo hành của Nón Xinh=> không áp dụng đổi, khách hàng chịu chi phí sửa chữa.</li>
+                <li> Sản phẩm đổi không thuộc cửa hàng.</li>
+                <li> Sản phẩm đã bị chỉnh sửa, bị bẩn, hỏng, lỗi…do những tác động bên ngoài sau khi mua; các chi tiết /phụ kiện gắn liền với sản phẩm không còn nguyên trạng.</li>
+            </ul>
+            
+            <p class="indam">ĐỐI VỚI SẢN PHẨM BỊ LỖI DO NGƯỜI SỬ DỤNG</p>
+            <ul>
+                <li> Áp dụng chung cho bán hàng online và bán hàng tại showroom</li>
+                <li> Phí đổi sản phẩm: Theo quy định của Nón Xinh.</li>
+            </ul>
+           
+            <p class="indam">QUY ĐỊNH VỀ PHÍ VẬN CHUYỂN ĐỔI HÀNG</p>
+            <ul>
+                <li> Đổi hàng do sản phẩm lỗi kĩ thuật/lỗi chủ quan dịch vụ của Nón Xinh: Nón Xinh chịu phí vận chuyển 2 chiều </li>
+                <li> Đổi hàng từ nhu cầu của khách hàng: Khách hàng chịu phí vận chuyển 1 chiều gửi hàng. Nón Xinh chịu phí gửi lại sản phẩm cho khách hàng.</li>
+            </ul>
+            
+    </section>
+
+    <section class="pr">
+        <div class="cot">
+            <h3> KÊNH TRUYỀN THÔNG </h3>
+            <div class="mangxh">
+                <a href="https://www.facebook.com/tea810"> <i class="fa-brands fa-facebook fa-2xl"></i> </a>
+                <a href="https://www.facebook.com/tea810"> <i class="fa-brands fa-youtube fa-2xl"></i> </a>
+                <a href="https://www.facebook.com/tea810"> <i class="fa-brands fa-instagram fa-2xl"></i> </a>
+                <a href="https://www.tiktok.com/@tea81004"> <i class="fa-brands fa-tiktok fa-2xl"></i> </a>
+            </div>
+        </div>
+        <div class="cot">
+            <h3> THÔNG TIN LIÊN HỆ </h3>
+            <p> Tư vấn mua hàng: 0833638353</p>
+            <p> Góp ý & Khiếu nại: 0123456789</p>
+            <p> Email: CSKHnonxinh@gmail.com</p>
+            <p> Trụ sở: Buôn Ma Thuột </p>
+        </div>
+        <div class="cot">
+            <h3> CHÍNH SÁCH BÁN HÀNG </h3>
+            <a href="../HTML/vanchuyen.html"> Chính sách vận chuyển </a>
+            <a href="../HTML/doitra.html"> Chính sách đổi trả </a>
+            <a href="../HTML/dichvu.html"> Điều khoản dịch vụ </a>
+            <a href="../HTML/thanhtoan.html"> Phương thức thanh toán </a>
+        </div>
+        </section>
+
+        <footer>
+        <div class="copyright">
+            <p>Bản quyền thuộc về Nón Xinh - Copyright 2024 © nonxinh.com.vn</p>
+        </div>
+        </footer>
+
+    <!-- Link IAVA -->
+    <script src="../JAVA/tmdt.js"></script>
+
+</body>
+</html>
